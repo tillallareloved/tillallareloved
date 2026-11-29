@@ -16,6 +16,10 @@ ${\textsf{\color{#eb8bc1}Sign My Webs!}}$
 <p align="center">
 
 <p align="center">
+
+<table align="center">
+  <tr>
+    <td align="center">
 ${\textsf{\color{#eb8bc1}I am christine! I also go by other names, but you can refer to me however you'd like, nicknames included!}}$ 
 ${\textsf{\color{#eb8bc1}I am a very outgoing person, but I also tend to get shy easily too! Do not take it personally!}}$
 ${\textsf{\color{#eb8bc1}I am autistic, mexican italian, and I am a cis female! PLEASE only use feminine pronouns on me!}}$
@@ -24,6 +28,9 @@ ${\textsf{\color{#eb8bc1}I am mainly with my friends, but I can be seen alone to
 ${\textsf{\color{#eb8bc1}I get distracted VERY easily, whispering me is a great way to int with me for any case! I LOVE talking to others!}}$
 ${\textsf{\color{#eb8bc1}C*H is ALWAYS encouraged! No matter if it's in my name or not, feel free to cuddle with me whenever! I HAVE CUDCOMF!}}$  
 ${\textsf{\color{#eb8bc1}psst.. I am THE arcee and christine daae...}}$
+</td>
+  </tr>
+</table>
 
 <p align="center">
 
