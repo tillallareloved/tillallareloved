@@ -5,13 +5,11 @@
   <tr>
     <td align="center">
 ${\textsf{\color{#eb8bc1}Sign My Webs!}}$ 
+
+[新book](https://musicofthenight.atabook.org/) [strawpage](https://sweetdecoden.straw.page/) [decomytree](https://decomytree.net/t/qv4evn)
 </td>
   </tr>
 </table>
-
-
-[新book](https://musicofthenight.atabook.org/) [strawpage](https://sweetdecoden.straw.page/) [decomytree](https://decomytree.net/t/qv4evn)
- 
 
 <p align="center">
 <img src="https://64.media.tumblr.com/319f3fb04af2a3aa2fec73382a986063/fee767e9e9624a60-26/s1280x1920/6f842a54d378a30ef59a679b577d5cd5531dad53.pnj?raw=true" width="500"> <br>
