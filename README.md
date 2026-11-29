@@ -2,9 +2,9 @@
 <img src=https://64.media.tumblr.com/06903be5c4ad0bf87711beb7fc8fe9e1/f0045f5d763ddbed-6c/s1280x1920/f52713ceb88e5950c27d45238b2dabb03e138c8b.pnj?raw=true" width="500"> <br>
 
 
-${\textsf{\color{#eb8bc1}Sign My Socials!}}$ 
+${\textsf{\color{#eb8bc1}Sign My Webs!}}$ 
 
-[新buk](https://musicofthenight.atabook.org/) [strawpage](https://sweetdecoden.straw.page/) [decomytree](https://decomytree.net/t/qv4evn)
+[新book](https://musicofthenight.atabook.org/) [strawpage](https://sweetdecoden.straw.page/) [decomytree](https://decomytree.net/t/qv4evn)
  
 
 <p align="center">
