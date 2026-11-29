@@ -6,7 +6,7 @@
     <td align="center">
 ${\textsf{\color{#eb8bc1}Sign My Webs!}}$ 
 
-[新book](https://musicofthenight.atabook.org/) [strawpage](https://sweetdecoden.straw.page/) [decomytree](https://decomytree.net/t/qv4evn)
+[新book](https://musicofthenight.atabook.org/) [strawpage](https://sweetdecoden.straw.page/)
 </td>
   </tr>
 </table>
